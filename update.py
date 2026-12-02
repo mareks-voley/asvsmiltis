@@ -123,7 +123,8 @@ def next_event_text(d, names, today):
             g.setdefault((u.get("event", ""), u.get("location", "")), []).extend(u.get("players", []))
         pre = " Šodien: " + "; ".join(", ".join(names.get(p, p) for p in dict.fromkeys(pl)) + f" ({ev}, {loc})" for (ev, loc), pl in g.items()) + "."
     if not fut:
-        return pre
+        # starpsezona: kopsavilkumā skaidri pasaka, ka tuvāko turnīru nav (agrāk aģents to pārrakstīja ar roku)
+        return pre or " Tuvāko turnīru nav – starpsezona, jaunie kalendāri vēl nav publicēti."
     first = min(u["date"] for u in fut)
     evs = [u for u in fut if u["date"] == first]
     y, m, dd = first.split("-")
