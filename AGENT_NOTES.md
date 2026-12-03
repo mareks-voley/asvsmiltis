@@ -24,6 +24,7 @@
 - Lapa ir tikai par pludmales volejbolu. Anna Rīta rudenī spēlē zāles volejbolu – to neliekam.
 - Vārdu rakstība: Marta Vildere, Loreta Cabule, Kitija Martini Ādamsone, Evelīna Krieva, Karlīna Kazaka, Līva Ēbere, Anna Rīta.
 
+- 2026-12-03: VolleyballLife API no Claude mākoņa sesijas atbild `403 Ip Forbidden` (update.py palaišana ilgst ~3 min un neko nemaina). GitHub Actions no GitHub serveriem strādā normāli – tas nav lapas defekts; VBL datus uzticēt Action palaidumam, sesijā update.py palaist ar `timeout 500`.
 - WebFetch nedarbina JavaScript: asvsmiltis.com rāda "Ielādē…" – tas ir normāli; datus pārbaudīt ar `check.py --live`.
 - Tulane un Southern Miss lapas WebFetch reizēm atgriež client_error; FIU kalendārs 2026-10-22 rādīja tikai pavasara 2026 sezonu; UTEP un Coastal rudens kalendāru nepublicē.
 - data.json formāts: `json.dump(d, f, ensure_ascii=False, indent=1)` (kā update.py), citādi diff ir milzīgs.
