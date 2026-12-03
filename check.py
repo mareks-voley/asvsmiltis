@@ -69,7 +69,10 @@ def main():
             E(f"Dati nav atjaunināti {age_h:.0f} stundas (meta.updatedAt={meta['updatedAt']})")
     except Exception:  # noqa: BLE001
         E("meta.updatedAt trūkst vai nav derīgs")
-    today_logs = [l for l in meta.get("log", []) if str(l.get("at", "")).startswith(today.isoformat())]
+    for i, l in enumerate(meta.get("log", [])):
+        if not isinstance(l, dict) or "at" not in l or "text" not in l:
+            E(f"meta.log[{i}] nav objekts {{\"at\", \"text\"}}: {str(l)[:60]}")
+    today_logs = [l for l in meta.get("log", []) if isinstance(l, dict) and str(l.get("at", "")).startswith(today.isoformat())]
     if not any("VolleyballLife" in l.get("text", "") for l in today_logs):
         W("Šodien žurnālā nav VolleyballLife skripta ieraksta (GitHub Actions varēja nenostrādāt)")
     if now.hour * 60 + now.minute >= 8 * 60 and not any(
