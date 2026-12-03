@@ -1,15 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-03T05:14+02:00",
+  "updatedAt": "2026-12-04T00:10+02:00",
   "season": "2026/27",
   "seasonStart": "2026-08-01",
-  "summary": "Šonakt jaunu rezultātu nebija. Rudens sezona beigusies; pavasara 2027 turnīri vēl nav izziņoti.",
+  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona, jaunie kalendāri vēl nav publicēti.",
   "nextCheck": "katru rītu ap 6:00 pēc Rīgas laika",
   "log": [
-   {
-    "at": "2026-11-20T05:08+02:00",
-    "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 1"
-   },
    {
     "at": "2026-11-20T05:09+02:00",
     "text": "Pārbaude: plānotais GitHub Actions palaidums līdz 03:08 UTC atkal nebija sācies – palaists ar roku, veiksmīgi, VolleyballLife jaunu rezultātu nav; Cabules Tulane pāru turnīrs 20.11. paliek; kopsavilkumā pievienots šodienas turnīrs (update.py tagad raksta arī 'Šodien: …'). Kļūdu nav."
@@ -125,6 +121,10 @@
    {
     "at": "2026-12-03T05:14+02:00",
     "text": "Pārbaude: GitHub Actions 23:20 UTC veiksmīgs, VolleyballLife jaunu rezultātu nav; skolu pavasara 2027 kalendāri vēl nav publicēti; check.py bez kļūdām, nekas nav jālabo."
+   },
+   {
+    "at": "2026-12-04T00:10+02:00",
+    "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
    }
   ],
   "removedIds": [
