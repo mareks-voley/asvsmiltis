@@ -1,15 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-16T05:16+02:00",
+  "updatedAt": "2026-12-17T05:08+02:00",
   "season": "2026/27",
   "seasonStart": "2026-08-01",
-  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona, 2027. gada pavasara kalendāri vēl nav publicēti.",
+  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona, jaunie kalendāri vēl nav publicēti.",
   "nextCheck": "katru rītu ap 6:00 pēc Rīgas laika",
   "log": [
-   {
-    "at": "2026-12-02T05:08+02:00",
-    "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
-   },
    {
     "at": "2026-12-02T05:14+02:00",
     "text": "Pārbaude: plānotais Actions palaidums līdz 03:08 UTC nebija sācies – palaists ar roku, veiksmīgs, jaunu rezultātu nav; skolu 2027. gada kalendāri vēl nav publicēti (meklēšanā tikai 2026), tuvāko 30 dienu turnīru nav; update.py kopsavilkums starpsezonā tagad pats norāda, ka turnīru nav. Kļūdu nav."
@@ -125,6 +121,10 @@
    {
     "at": "2026-12-16T05:16+02:00",
     "text": "Pārbaude: plānotie nakts GitHub Actions palaidumi līdz 03:09 UTC nebija sākušies – palaists ar roku, veiksmīgi, VolleyballLife jaunu rezultātu nav; 2027. gada skolu kalendāri vēl nav publicēti (WebSearch), gaidāmo turnīru 30 dienās nav; check.py bez kļūdām."
+   },
+   {
+    "at": "2026-12-17T05:08+02:00",
+    "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
    }
   ],
   "removedIds": [
