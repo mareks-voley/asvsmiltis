@@ -1,15 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T00:03+02:00",
+  "updatedAt": "2026-12-22T05:14+02:00",
   "season": "2026/27",
   "seasonStart": "2026-08-01",
-  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona, jaunie kalendāri vēl nav publicēti.",
+  "summary": "Šonakt jaunu rezultātu nebija. Starpsezona – tuvāko turnīru 30 dienās nav; UTEP 2027. gada sezonu sāks 26. februārī Tuksonā (Cactus Classic).",
   "nextCheck": "katru rītu ap 6:00 pēc Rīgas laika",
   "log": [
-   {
-    "at": "2026-12-07T05:13+02:00",
-    "text": "Pārbaude: GitHub Actions 01:19 palaidums veiksmīgs, 05:08 palaists vēlreiz ar roku – veiksmīgs, VolleyballLife jaunu rezultātu nav; skolu pavasara 2027 kalendāri vēl nav publicēti (meklēšanā tikai 2026); check.py bez kļūdām."
-   },
    {
     "at": "2026-12-08T05:08+02:00",
     "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
@@ -125,6 +121,10 @@
    {
     "at": "2026-12-22T00:03+02:00",
     "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
+   },
+   {
+    "at": "2026-12-22T05:14+02:00",
+    "text": "Pārbaude: Action palaidums 22:03 UTC (00:03 Rīgā) veiksmīgs, jaunu datu nav; check.py bez kļūdām; starpsezona – turnīru 30 dienās nav; UTEP publicējis 2027. gada kalendāru (sākums 26.02.), pārējo skolu 2027. gada kalendāri vēl nav; atvērtu jautājumu nav."
    }
   ],
   "removedIds": [
