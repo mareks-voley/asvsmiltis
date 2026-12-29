@@ -1,15 +1,11 @@
 {
  "meta": {
-  "updatedAt": "2026-12-29T01:49+02:00",
+  "updatedAt": "2026-12-29T05:11+02:00",
   "season": "2026/27",
   "seasonStart": "2026-08-01",
-  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona, jaunie kalendāri vēl nav publicēti.",
+  "summary": "Šonakt jaunu rezultātu nebija. Tuvāko turnīru nav – starpsezona; pavasara sezona sāksies februāra beigās.",
   "nextCheck": "katru rītu ap 6:00 pēc Rīgas laika",
   "log": [
-   {
-    "at": "2026-12-14T05:12+02:00",
-    "text": "Pārbaude: plānotie GitHub Actions palaidumi līdz 05:07 nebija sākušies – palaists ar roku, veiksmīgs, VolleyballLife jaunu rezultātu nav; starpsezona – TCU kalendārā vēl tikai 2026. gada rudens, 2027. gada pavasara kalendāri skolu ziņās vēl nav publicēti; check.py bez kļūdām."
-   },
    {
     "at": "2026-12-15T00:32+02:00",
     "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
@@ -125,6 +121,10 @@
    {
     "at": "2026-12-29T01:49+02:00",
     "text": "VolleyballLife: jaunu rezultātu nav; nākamie turnīri: 0"
+   },
+   {
+    "at": "2026-12-29T05:11+02:00",
+    "text": "Pārbaude: GitHub Actions 23:49 UTC veiksmīgs, check.py bez kļūdām, VolleyballLife jaunu datu nav (no sesijas 403, kā zināms); 2027. gada kalendāri (LSU) rāda pirmos turnīrus 26.–27.02. – 30 dienās turnīru nav. Nekas nav jālabo."
    }
   ],
   "removedIds": [
